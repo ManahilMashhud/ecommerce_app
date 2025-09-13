@@ -1,0 +1,35 @@
+name: ecommerce_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_nav_bar: ^5.0.7
+  provider: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1   # ✅ App logo ke liye add kiya
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/images/
+    - assets/icons/
+
+# ✅ App logo (launcher icon) configuration
+flutter_launcher_icons:   # <-- yahan "flutter_icons" nahi chalega
+  android: true
+  ios: true
+  image_path: "assets/icons/restaurant.png"
